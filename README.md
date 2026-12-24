@@ -15,14 +15,14 @@ A collaborative university project exploring workspace matching, database-backed
 `PHP` · `MySQL` · `HTML` · `CSS` · `JavaScript`
 
 ### 02 / AutoCare
-A maintenance-tracking application project focused on organising practical workflows and managing persistent records.
+A vehicle maintenance manager for recording service history, tracking costs and managing reminders in a database-backed web application.
 
-`Database systems` · `Software engineering` · `Git`
+`PHP` · `MySQL` · `HTML` · `CSS` · `JavaScript`
 
-### 03 / Scientific calculator
-Java desktop GUI coursework using object-oriented design and mathematical functions.
+### 03 / Simple Model Computer
+A computer organization lab case study covering microprogrammed control, register transfers and instruction execution. A separate portable Python reference model demonstrates the concepts with automated tests.
 
-`Java` · `Swing`
+`Computer architecture` · `Assembly concepts` · `Python` · `Unit testing`
 
 ### 04 / 3D graphics and animation
 Computer graphics coursework using hierarchical objects, geometry, transformations and animation.
