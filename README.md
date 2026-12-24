@@ -81,8 +81,14 @@ Undergraduate coursework and practical team projects spanning web development, J
 - Explore AI-assisted development and practical workflow improvements.
 - Keep learning through hands-on projects, collaboration and continuous improvement.
 
-**Communication:** Arabic (native) · English (fluent) · Mandarin Chinese (HSK 3)
+## Languages
+
+![Arabic](https://img.shields.io/badge/Arabic-0F766E?style=flat-square) ![English](https://img.shields.io/badge/English-1D4ED8?style=flat-square) ![Chinese](https://img.shields.io/badge/Chinese-B91C1C?style=flat-square)
 
 ---
+
+## Contact
+
+✉️ [suhaibjt@gmail.com](mailto:suhaibjt@gmail.com)
 
 *From coursework to practical solutions, one project at a time.*
