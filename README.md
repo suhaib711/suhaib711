@@ -38,6 +38,11 @@ Academic labs involving VLANs, routing, network diagnostics and packet analysis.
 
 **Stack:** Cisco Packet Tracer / Wireshark / TCP/IP
 
+### 06 / Afterglow — Urban Render Lab
+An interactive 3D cityscape exploring procedural urban design, real-time lighting, cinematic post-processing and responsive browser controls. Built with AI-assisted development and tested across desktop and mobile layouts.
+
+`Three.js` · `JavaScript` · `WebGL` · `Vite`
+
 *Project repositories remain private. The descriptions above are public summaries only.*
 
 ---
