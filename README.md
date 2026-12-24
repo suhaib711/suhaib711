@@ -1,80 +1,88 @@
-<h1 align="center">Hi, I'm Suhaib Jalal 👋</h1>
-<h3 align="center">Software Engineering Student · Full-Stack Development · Software Quality</h3>
-<p align="center"><em>From an idea to a working, reliable application.</em></p>
+# Suhaib Jalal
 
-<p align="center">
-  <img alt="Open to training and internships" src="https://img.shields.io/badge/Open_to-Training_%26_Internships-2EA44F?style=for-the-badge" />
-  <img alt="Hangzhou, China" src="https://img.shields.io/badge/Based_in-Hangzhou,_China-2563EB?style=for-the-badge" />
-  <img alt="Web development and QA" src="https://img.shields.io/badge/Focus-Web_Development_%26_QA-0D9488?style=for-the-badge" />
-</p>
+**Software Engineering undergraduate · Zhejiang University of Technology**  
+Hangzhou, China | Full-stack development, software quality and automation
+
+[![Training availability](https://img.shields.io/badge/Available_for-Remote_Technical_Training-0F766E?style=flat-square)](https://github.com/suhaib711) ![Field](https://img.shields.io/badge/Field-Software_Engineering-334155?style=flat-square)
+
+> I want to understand the entire life cycle of software: how an idea becomes an application, how its data is managed, and how the final product is tested and improved.
+
+## Project showcase
+
+### 01 / SynergySpace
+A collaborative university project exploring workspace matching, database-backed web interfaces and rating systems.
+
+`PHP` · `MySQL` · `HTML` · `CSS` · `JavaScript`
+
+### 02 / AutoCare
+A maintenance-tracking application project focused on organising practical workflows and managing persistent records.
+
+`Database systems` · `Software engineering` · `Git`
+
+### 03 / Scientific calculator
+Java desktop GUI coursework using object-oriented design and mathematical functions.
+
+`Java` · `Swing`
+
+### 04 / 3D graphics and animation
+Computer graphics coursework using hierarchical objects, geometry, transformations and animation.
+
+**Stack:** C++ / OpenGL
+
+### 05 / Network design and analysis
+Academic labs involving VLANs, routing, network diagnostics and packet analysis.
+
+**Stack:** Cisco Packet Tracer / Wireshark / TCP/IP
+
+*Project repositories remain private. The descriptions above are public summaries only.*
 
 ---
 
-## 👨‍💻 About me
+## ⚙️ Engineering practice
 
-I'm a Software Engineering undergraduate at **Zhejiang University of Technology (ZJUT)** in Hangzhou, China. I enjoy building practical applications, connecting user interfaces to databases, and investigating what makes software dependable.
-
-My coursework spans full-stack web development, Java and C++ programming, data structures, database systems, operating systems, computer graphics, and networking. I also explore AI-assisted development and automation as ways to improve engineering workflows.
-
-## 💡 What I bring
-
-- **Full-stack web development:** PHP, HTML, CSS, JavaScript and MySQL, with experience in database-backed university projects.
-- **Software development:** object-oriented programming, problem-solving, data structures and algorithm analysis in Java, C, C++ and Python.
-- **Software quality:** debugging, functional testing, and an interest in improving reliability through clearer code and documentation.
-- **Database and systems foundations:** relational schema design, SQL queries, operating systems and networking fundamentals.
-- **Collaboration:** working in university teams using Git and GitHub, alongside experience as a WEnet marketing team member.
-
-## 🛠️ Technical skills
-
-<p align="center">
-  <img alt="C, C++, Java, Python, PHP, JavaScript, HTML, CSS, MySQL, PostgreSQL, Git and GitHub" src="https://skillicons.dev/icons?i=c,cpp,java,py,php,js,html,css,mysql,postgres,git,github&perline=6" />
-</p>
-
-| Area | Technologies and concepts |
-| :--- | :--- |
-| Programming | Java · C · C++ · Python · PHP · JavaScript |
-| Web & databases | HTML5 · CSS3 · SQL · MySQL · PostgreSQL · XAMPP |
-| Development | Git · GitHub · VS Code · Visual Studio · IntelliJ IDEA |
-| Graphics & networking | OpenGL · Cisco Packet Tracer · Wireshark · TCP/IP |
-
-## 🧠 Computer science foundations
-
-![Data structures](https://img.shields.io/badge/Data_Structures-2563EB?style=for-the-badge) ![Algorithms](https://img.shields.io/badge/Algorithms-7C3AED?style=for-the-badge) ![Databases](https://img.shields.io/badge/Databases-0D9488?style=for-the-badge) ![Operating systems](https://img.shields.io/badge/Operating_Systems-334155?style=for-the-badge) ![Networks](https://img.shields.io/badge/Computer_Networks-2563EB?style=for-the-badge) ![Graphics](https://img.shields.io/badge/Computer_Graphics-DB2777?style=for-the-badge)
-
-## 🚀 Selected projects
-
-| Project | What it explores | Stack |
+| Build | Verify | Collaborate |
 | :--- | :--- | :--- |
-| **SynergySpace** | Team-built workspace matching platform, including web interfaces, database design and ratings. | PHP · MySQL · HTML · CSS · JS |
-| **AutoCare** | Maintenance-tracking application project, focused on management workflows and data persistence. | Databases · Software engineering · Git |
-| **Scientific Calculator** | Desktop GUI coursework with mathematical functions and object-oriented design. | Java · Swing |
-| **3D Graphics & Animation** | Hierarchical composite objects, transformations, geometry and animation in a graphics project. | C++ · OpenGL |
-| **Network Design & Analysis** | Academic networking labs for VLANs, routing and packet analysis. | Packet Tracer · Wireshark · TCP/IP |
+| Database-driven web applications, interfaces and object-oriented programs | Debugging, functional testing, SQL queries and network diagnostics | Git-based team projects, documentation and clear communication |
 
-> 🔒 Project repositories are private. Only high-level summaries are shown here; no source code or team files are published.
+## Technology stack
 
-## 🎓 Education & experience
+**Programming**
 
-- **Software Engineering, Zhejiang University of Technology** · 2024–present
-- **Academic software projects** · team development, database-backed applications and systems coursework
-- **WEnet** · marketing team member
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## 🎯 Current goals
+**Web and data**
 
-- Gain hands-on, mentor-guided software engineering training, especially in web development and testing.
-- Strengthen backend development, database design, automation and software quality skills.
-- Build well-structured applications, document them clearly and grow through collaboration.
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
 
-## 🌍 Languages
+**Development tools**
 
-![Arabic native](https://img.shields.io/badge/Arabic-Native-0D9488?style=for-the-badge) ![English fluent](https://img.shields.io/badge/English-Fluent-2563EB?style=for-the-badge) ![Mandarin HSK 3](https://img.shields.io/badge/Mandarin-HSK_3-DC2626?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square) ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 
-## 🤝 Open to
-
-- Remote software engineering training and internships
-- Web development, backend systems and software testing
-- Technical collaboration, feedback and learning from experienced developers
+**Academic foundations:** data structures, algorithms, databases, object-oriented design, computer architecture, operating systems, computer networks and graphics.
 
 ---
 
-<p align="center"><em>Keep learning. Keep building. Keep improving.</em></p>
+## Experience beyond code
+
+### WEnet | Marketing Team Member
+**February 2023 – Present**
+
+My marketing team experience gives me a perspective beyond technical development. It complements my engineering studies through collaboration and an interest in how products are communicated to users.
+
+### Zhejiang University of Technology | Software Engineering
+**September 2024 – Present · Hangzhou, China**
+
+Undergraduate coursework and practical team projects spanning web development, Java and C++, relational databases, computer networks and graphics.
+
+## Learning direction
+
+- Build reliable full-stack and backend applications.
+- Develop stronger software testing, debugging and automation skills.
+- Explore AI-assisted development and practical workflow improvements.
+- Learn from experienced engineers through remote technical training and internship opportunities.
+
+**Communication:** Arabic (native) · English (fluent) · Mandarin Chinese (HSK 3)
+
+---
+
+*From coursework to practical solutions, one project at a time.*
