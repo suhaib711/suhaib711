@@ -3,7 +3,7 @@
 **Software Engineering undergraduate · Zhejiang University of Technology**  
 Hangzhou, China | Full-stack development, software quality and automation
 
-[![Training availability](https://img.shields.io/badge/Available_for-Remote_Technical_Training-0F766E?style=flat-square)](https://github.com/suhaib711) ![Field](https://img.shields.io/badge/Field-Software_Engineering-334155?style=flat-square)
+![Field](https://img.shields.io/badge/Field-Software_Engineering-334155?style=flat-square)
 
 > I want to understand the entire life cycle of software: how an idea becomes an application, how its data is managed, and how the final product is tested and improved.
 
@@ -79,7 +79,7 @@ Undergraduate coursework and practical team projects spanning web development, J
 - Build reliable full-stack and backend applications.
 - Develop stronger software testing, debugging and automation skills.
 - Explore AI-assisted development and practical workflow improvements.
-- Learn from experienced engineers through remote technical training and internship opportunities.
+- Keep learning through hands-on projects, collaboration and continuous improvement.
 
 **Communication:** Arabic (native) · English (fluent) · Mandarin Chinese (HSK 3)
 
