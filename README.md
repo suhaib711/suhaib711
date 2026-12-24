@@ -3,11 +3,15 @@
 **Software Engineering undergraduate · Zhejiang University of Technology**  
 Hangzhou, China | Full-stack development, software quality and automation
 
-![Field](https://img.shields.io/badge/Field-Software_Engineering-334155?style=flat-square)
+![Field](https://img.shields.io/badge/Software_Engineering-2563EB?style=for-the-badge) ![Focus](https://img.shields.io/badge/Full--Stack_Development-0F766E?style=for-the-badge) ![Quality](https://img.shields.io/badge/Software_Quality-7C3AED?style=for-the-badge)
 
-> I want to understand the entire life cycle of software: how an idea becomes an application, how its data is managed, and how the final product is tested and improved.
+## 👋 About Me
 
-## Project showcase
+I’m a software engineering undergraduate at Zhejiang University of Technology, based in Hangzhou, China. I enjoy building practical, database-driven applications and exploring the full software lifecycle, from planning and development to testing and continuous improvement.
+
+My interests span full-stack development, databases, software quality and automation. I also bring experience in marketing and collaborative projects, which helps me think about both the technology and the people using it.
+
+## 🚀 Project showcase
 
 ### 01 / SynergySpace
 A collaborative university project exploring workspace matching, database-backed web interfaces and rating systems.
@@ -44,7 +48,7 @@ Academic labs involving VLANs, routing, network diagnostics and packet analysis.
 | :--- | :--- | :--- |
 | Database-driven web applications, interfaces and object-oriented programs | Debugging, functional testing, SQL queries and network diagnostics | Git-based team projects, documentation and clear communication |
 
-## Technology stack
+## 🛠️ Technology stack
 
 **Programming**
 
@@ -62,7 +66,7 @@ Academic labs involving VLANs, routing, network diagnostics and packet analysis.
 
 ---
 
-## Experience beyond code
+## 💼 Experience beyond code
 
 ### WEnet | Marketing Team Member
 **February 2023 – Present**
@@ -74,20 +78,20 @@ My marketing team experience gives me a perspective beyond technical development
 
 Undergraduate coursework and practical team projects spanning web development, Java and C++, relational databases, computer networks and graphics.
 
-## Learning direction
+## 🎯 Learning direction
 
 - Build reliable full-stack and backend applications.
 - Develop stronger software testing, debugging and automation skills.
 - Explore AI-assisted development and practical workflow improvements.
 - Keep learning through hands-on projects, collaboration and continuous improvement.
 
-## Languages
+## 🌐 Languages
 
 ![Arabic](https://img.shields.io/badge/Arabic-0F766E?style=flat-square) ![English](https://img.shields.io/badge/English-1D4ED8?style=flat-square) ![Chinese](https://img.shields.io/badge/Chinese-B91C1C?style=flat-square)
 
 ---
 
-## Contact
+## 📬 Contact
 
 ✉️ [suhaibjt@gmail.com](mailto:suhaibjt@gmail.com)
 
